@@ -26,7 +26,18 @@ class PPOPolicy:
 
     def __init__(self, model_path, deterministic=True):
         from stable_baselines3 import PPO
-        self.model = PPO.load(model_path, device="cpu")
+        # Model zips pickle spaces/buffers with numpy- and Python-version-specific
+        # internals (a numpy 2 save fails to load on numpy 1.x). Supply those entries
+        # directly so loading works across versions; inference does not need them.
+        e = NavEnv()
+        self.model = PPO.load(model_path, device="cpu", custom_objects={
+            "observation_space": e.observation_space,
+            "action_space": e.action_space,
+            "lr_schedule": lambda _: 3e-4,
+            "clip_range": lambda _: 0.2,
+            "_last_obs": None,
+            "_last_episode_starts": None,
+        })
         self.deterministic = deterministic
 
     def reset(self, seed=None):
