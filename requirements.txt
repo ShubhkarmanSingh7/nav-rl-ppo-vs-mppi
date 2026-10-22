@@ -1,0 +1,8 @@
+gymnasium>=0.29
+stable-baselines3>=2.3
+numpy
+matplotlib
+imageio
+tqdm
+# needed by SB3 for tensorboard_log=...
+tensorboard

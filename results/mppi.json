@@ -1,0 +1,919 @@
+{
+  "policy": "mppi",
+  "seeds": [
+    1000,
+    1099
+  ],
+  "env_kwargs": null,
+  "summary": {
+    "n_episodes": 100,
+    "success_rate": 0.96,
+    "collision_rate": 0.0,
+    "timeout_rate": 0.04,
+    "mean_path_length_success": 7.979501484995974,
+    "mean_steps": 117.68,
+    "mean_reward": 90.14580308832416
+  },
+  "episodes": [
+    {
+      "seed": 1000,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 107,
+      "path_length": 8.952241111430343,
+      "reward": 104.52038296141558
+    },
+    {
+      "seed": 1001,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 123,
+      "path_length": 9.19364138186211,
+      "reward": 91.60452905939975
+    },
+    {
+      "seed": 1002,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 99,
+      "path_length": 7.44324937425554,
+      "reward": 86.27737175200014
+    },
+    {
+      "seed": 1003,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 280,
+      "path_length": 10.597302043996752,
+      "reward": 106.45925107142709
+    },
+    {
+      "seed": 1004,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 92,
+      "path_length": 7.705710161477329,
+      "reward": 94.68338283231496
+    },
+    {
+      "seed": 1005,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 99,
+      "path_length": 7.911410386674104,
+      "reward": 92.00834288561485
+    },
+    {
+      "seed": 1006,
+      "success": false,
+      "collision": false,
+      "timeout": true,
+      "steps": 300,
+      "path_length": 6.830972232902421,
+      "reward": 58.896272078367325
+    },
+    {
+      "seed": 1007,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 85,
+      "path_length": 7.137161179818212,
+      "reward": 89.30326098547853
+    },
+    {
+      "seed": 1008,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 106,
+      "path_length": 8.225795099604875,
+      "reward": 88.21739424290163
+    },
+    {
+      "seed": 1009,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 77,
+      "path_length": 6.428569416794924,
+      "reward": 80.3239876309638
+    },
+    {
+      "seed": 1010,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 92,
+      "path_length": 7.415756384469567,
+      "reward": 91.93227723864567
+    },
+    {
+      "seed": 1011,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 111,
+      "path_length": 8.659915958158672,
+      "reward": 97.95409961598163
+    },
+    {
+      "seed": 1012,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 143,
+      "path_length": 10.693070176476613,
+      "reward": 113.9494688969543
+    },
+    {
+      "seed": 1013,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 85,
+      "path_length": 7.1717553673312056,
+      "reward": 89.4752226321005
+    },
+    {
+      "seed": 1014,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 112,
+      "path_length": 6.475544532947242,
+      "reward": 77.63445745734612
+    },
+    {
+      "seed": 1015,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 95,
+      "path_length": 7.326519358018413,
+      "reward": 87.00609299894015
+    },
+    {
+      "seed": 1016,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 93,
+      "path_length": 7.693292408436536,
+      "reward": 92.82218020082792
+    },
+    {
+      "seed": 1017,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 106,
+      "path_length": 8.108557271398604,
+      "reward": 91.00559766777847
+    },
+    {
+      "seed": 1018,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 237,
+      "path_length": 10.433355683204717,
+      "reward": 109.79963162436991
+    },
+    {
+      "seed": 1019,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 121,
+      "path_length": 7.456831689295356,
+      "reward": 86.77207656075917
+    },
+    {
+      "seed": 1020,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 71,
+      "path_length": 6.005203105323017,
+      "reward": 77.99063768969404
+    },
+    {
+      "seed": 1021,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 85,
+      "path_length": 6.965933564724399,
+      "reward": 81.81773068339271
+    },
+    {
+      "seed": 1022,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 91,
+      "path_length": 7.283038866147402,
+      "reward": 84.33427958651518
+    },
+    {
+      "seed": 1023,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 84,
+      "path_length": 7.128876719996333,
+      "reward": 90.41531491526271
+    },
+    {
+      "seed": 1024,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 84,
+      "path_length": 6.463566079549492,
+      "reward": 76.80530053566237
+    },
+    {
+      "seed": 1025,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 82,
+      "path_length": 6.428273275191893,
+      "reward": 76.46010249658269
+    },
+    {
+      "seed": 1026,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 94,
+      "path_length": 7.936262028850617,
+      "reward": 97.51702449804365
+    },
+    {
+      "seed": 1027,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 113,
+      "path_length": 7.7906196858733905,
+      "reward": 82.76720102264956
+    },
+    {
+      "seed": 1028,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 83,
+      "path_length": 7.080120827257634,
+      "reward": 89.85477815456287
+    },
+    {
+      "seed": 1029,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 123,
+      "path_length": 9.830481814220544,
+      "reward": 115.06331768612483
+    },
+    {
+      "seed": 1030,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 118,
+      "path_length": 9.057236850867048,
+      "reward": 84.45295688720375
+    },
+    {
+      "seed": 1031,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 91,
+      "path_length": 7.4230569503735735,
+      "reward": 87.4647131482646
+    },
+    {
+      "seed": 1032,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 127,
+      "path_length": 9.823448152653876,
+      "reward": 108.05712165375735
+    },
+    {
+      "seed": 1033,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 127,
+      "path_length": 9.830820171907538,
+      "reward": 107.65079775254789
+    },
+    {
+      "seed": 1034,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 115,
+      "path_length": 7.591701797628777,
+      "reward": 87.7623379966742
+    },
+    {
+      "seed": 1035,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 89,
+      "path_length": 7.487002932792532,
+      "reward": 93.67650019114097
+    },
+    {
+      "seed": 1036,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 166,
+      "path_length": 9.682052756473425,
+      "reward": 110.0797118657779
+    },
+    {
+      "seed": 1037,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 94,
+      "path_length": 7.692885006673169,
+      "reward": 91.18768199634478
+    },
+    {
+      "seed": 1038,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 91,
+      "path_length": 6.806629667244851,
+      "reward": 79.05871649397385
+    },
+    {
+      "seed": 1039,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 161,
+      "path_length": 7.347983818873764,
+      "reward": 83.52744966320341
+    },
+    {
+      "seed": 1040,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 86,
+      "path_length": 7.170917755924166,
+      "reward": 87.28849848921679
+    },
+    {
+      "seed": 1041,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 90,
+      "path_length": 7.427167513361201,
+      "reward": 89.6695707632999
+    },
+    {
+      "seed": 1042,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 78,
+      "path_length": 6.553981656022369,
+      "reward": 84.0950562026662
+    },
+    {
+      "seed": 1043,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 90,
+      "path_length": 6.671512508392335,
+      "reward": 84.53510432694765
+    },
+    {
+      "seed": 1044,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 93,
+      "path_length": 6.723974484670906,
+      "reward": 77.58855839268728
+    },
+    {
+      "seed": 1045,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 105,
+      "path_length": 8.103198501095179,
+      "reward": 92.40384398495888
+    },
+    {
+      "seed": 1046,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 98,
+      "path_length": 7.324377556191756,
+      "reward": 90.02963204992977
+    },
+    {
+      "seed": 1047,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 115,
+      "path_length": 9.164216134883466,
+      "reward": 103.96929230955806
+    },
+    {
+      "seed": 1048,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 114,
+      "path_length": 9.01362020727247,
+      "reward": 103.86317773814588
+    },
+    {
+      "seed": 1049,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 86,
+      "path_length": 7.262539159879089,
+      "reward": 91.29706687999249
+    },
+    {
+      "seed": 1050,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 115,
+      "path_length": 8.729586525820192,
+      "reward": 97.17166537431757
+    },
+    {
+      "seed": 1051,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 109,
+      "path_length": 9.340116699039937,
+      "reward": 111.32487021617249
+    },
+    {
+      "seed": 1052,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 97,
+      "path_length": 6.6890117070637665,
+      "reward": 80.57636619363213
+    },
+    {
+      "seed": 1053,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 128,
+      "path_length": 10.588440496148543,
+      "reward": 115.82941213864677
+    },
+    {
+      "seed": 1054,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 180,
+      "path_length": 8.92631341740489,
+      "reward": 94.5184366352907
+    },
+    {
+      "seed": 1055,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 85,
+      "path_length": 6.890163838770237,
+      "reward": 83.15017911388878
+    },
+    {
+      "seed": 1056,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 80,
+      "path_length": 6.734679738804698,
+      "reward": 84.04814538447701
+    },
+    {
+      "seed": 1057,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 86,
+      "path_length": 6.647976475348695,
+      "reward": 78.66018134361867
+    },
+    {
+      "seed": 1058,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 111,
+      "path_length": 9.425746127706955,
+      "reward": 112.71397069996216
+    },
+    {
+      "seed": 1059,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 118,
+      "path_length": 9.493704410642382,
+      "reward": 106.83894066439831
+    },
+    {
+      "seed": 1060,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 74,
+      "path_length": 6.107572555914521,
+      "reward": 78.37689881617005
+    },
+    {
+      "seed": 1061,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 110,
+      "path_length": 8.353650566237048,
+      "reward": 96.06502000376307
+    },
+    {
+      "seed": 1062,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 105,
+      "path_length": 8.030532065581067,
+      "reward": 90.93066390552208
+    },
+    {
+      "seed": 1063,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 89,
+      "path_length": 7.4757019831798965,
+      "reward": 90.91425870751382
+    },
+    {
+      "seed": 1064,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 111,
+      "path_length": 9.47308750674128,
+      "reward": 112.51131319564169
+    },
+    {
+      "seed": 1065,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 99,
+      "path_length": 7.084163371566679,
+      "reward": 82.46464096150835
+    },
+    {
+      "seed": 1066,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 96,
+      "path_length": 7.585386886168269,
+      "reward": 87.04691992343794
+    },
+    {
+      "seed": 1067,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 91,
+      "path_length": 6.845457398297732,
+      "reward": 79.51824252722012
+    },
+    {
+      "seed": 1068,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 92,
+      "path_length": 6.6564928095787765,
+      "reward": 82.89660943820292
+    },
+    {
+      "seed": 1069,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 101,
+      "path_length": 8.337004491873087,
+      "reward": 99.06583934751866
+    },
+    {
+      "seed": 1070,
+      "success": false,
+      "collision": false,
+      "timeout": true,
+      "steps": 300,
+      "path_length": 3.264169893041253,
+      "reward": 8.116078134535751
+    },
+    {
+      "seed": 1071,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 195,
+      "path_length": 8.843716848571784,
+      "reward": 89.22019280205194
+    },
+    {
+      "seed": 1072,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 141,
+      "path_length": 7.578926336392758,
+      "reward": 76.48559674468541
+    },
+    {
+      "seed": 1073,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 100,
+      "path_length": 8.212828743085266,
+      "reward": 98.61212825459882
+    },
+    {
+      "seed": 1074,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 76,
+      "path_length": 6.333680837973953,
+      "reward": 79.87519075393733
+    },
+    {
+      "seed": 1075,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 98,
+      "path_length": 7.58180307513103,
+      "reward": 87.87047302540952
+    },
+    {
+      "seed": 1076,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 77,
+      "path_length": 6.453035238478335,
+      "reward": 81.87202313111285
+    },
+    {
+      "seed": 1077,
+      "success": false,
+      "collision": false,
+      "timeout": true,
+      "steps": 300,
+      "path_length": 5.5367174303159095,
+      "reward": 43.355955957628375
+    },
+    {
+      "seed": 1078,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 95,
+      "path_length": 7.747398712858557,
+      "reward": 89.11461852683131
+    },
+    {
+      "seed": 1079,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 102,
+      "path_length": 7.927108428440987,
+      "reward": 87.83457598573955
+    },
+    {
+      "seed": 1080,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 108,
+      "path_length": 8.590424188598993,
+      "reward": 97.7581489935005
+    },
+    {
+      "seed": 1081,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 129,
+      "path_length": 10.252440891414878,
+      "reward": 111.20335047198733
+    },
+    {
+      "seed": 1082,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 90,
+      "path_length": 6.9999808518216025,
+      "reward": 82.5395938611845
+    },
+    {
+      "seed": 1083,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 87,
+      "path_length": 6.803442962840197,
+      "reward": 80.48403625546044
+    },
+    {
+      "seed": 1084,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 143,
+      "path_length": 11.408891389379281,
+      "reward": 125.3981470430656
+    },
+    {
+      "seed": 1085,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 91,
+      "path_length": 7.690058275312184,
+      "reward": 92.91588417677366
+    },
+    {
+      "seed": 1086,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 100,
+      "path_length": 8.508632308989762,
+      "reward": 103.05365469743217
+    },
+    {
+      "seed": 1087,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 202,
+      "path_length": 9.994745443807915,
+      "reward": 106.88174280670898
+    },
+    {
+      "seed": 1088,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 129,
+      "path_length": 10.58696165750735,
+      "reward": 118.06266571521085
+    },
+    {
+      "seed": 1089,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 208,
+      "path_length": 9.044026203878452,
+      "reward": 102.49903927089164
+    },
+    {
+      "seed": 1090,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 86,
+      "path_length": 7.191018892172722,
+      "reward": 88.79628158637667
+    },
+    {
+      "seed": 1091,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 105,
+      "path_length": 8.816258688829842,
+      "reward": 100.89701956011938
+    },
+    {
+      "seed": 1092,
+      "success": false,
+      "collision": false,
+      "timeout": true,
+      "steps": 300,
+      "path_length": 2.736658897879531,
+      "reward": 17.49049713243371
+    },
+    {
+      "seed": 1093,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 245,
+      "path_length": 6.993155209440735,
+      "reward": 76.00527845506015
+    },
+    {
+      "seed": 1094,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 108,
+      "path_length": 8.5712577927683,
+      "reward": 95.76101716138939
+    },
+    {
+      "seed": 1095,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 70,
+      "path_length": 5.87623370029032,
+      "reward": 76.55780415996902
+    },
+    {
+      "seed": 1096,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 74,
+      "path_length": 6.167532482557,
+      "reward": 79.45350339964347
+    },
+    {
+      "seed": 1097,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 112,
+      "path_length": 9.126390668796375,
+      "reward": 104.61056792850232
+    },
+    {
+      "seed": 1098,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 105,
+      "path_length": 8.143919100239874,
+      "reward": 97.79106580608081
+    },
+    {
+      "seed": 1099,
+      "success": true,
+      "collision": false,
+      "timeout": false,
+      "steps": 108,
+      "path_length": 9.073106022179124,
+      "reward": 108.11284599482018
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+runs/
+logs/*
+!logs/evaluations.npz
+.venv/
+models/final.zip
+# results/*.json is intentionally NOT ignored (keep the evaluation results in git)
