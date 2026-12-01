@@ -1,8 +1,8 @@
-gymnasium>=0.29
-stable-baselines3>=2.3
-numpy
-matplotlib
-imageio
-tqdm
+gymnasium==1.4.0
+stable_baselines3==2.9.0
+numpy==1.26.4
+matplotlib==3.5.1
+pillow==12.1.1
+tqdm==4.67.1
 # needed by SB3 for tensorboard_log=...
-tensorboard
+tensorboard==2.20.0

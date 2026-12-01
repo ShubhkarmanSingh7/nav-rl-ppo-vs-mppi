@@ -10,6 +10,10 @@ with 5–8 random circular obstacles. We compare:
 
 Both are evaluated on the same 100 held-out maps (seeds 1000–1099).
 
+**Summary:** Across the 100 held-out maps, PPO (lidar only) reaches **91%** success vs
+MPPI (ground-truth geometry) **96%**. The difference is not statistically significant
+(exact sign test, p = 0.125), and the whole gap comes from the 16 tight-start maps.
+
 ## Files
 
 | file | what |
@@ -23,6 +27,8 @@ Both are evaluated on the same 100 held-out maps (seeds 1000–1099).
 
 ## How to run
 
+Tested on **Python 3.10.12**. From a fresh virtual environment:
+
 ```bash
 pip install -r requirements.txt
 
@@ -32,7 +38,7 @@ tensorboard --logdir runs
 
 python evaluate.py --policy mppi --n 100
 python evaluate.py --policy ppo --model models/best.zip --n 100
-python evaluate.py --policy gotogoal --n 100 [--no-obstacles]
+python evaluate.py --policy gotogoal --n 100   # add --no-obstacles for obstacle-free check
 
 python analyze.py                      # paired analysis -> results/analysis.json
 python make_report.py                  # needs results/ppo.json and results/mppi.json
