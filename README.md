@@ -116,3 +116,9 @@ on those 20 maps, the held-out 91% is the honest number.
 - PPO model checkpoint was selected on 20 eval maps (seeds 2000-2019); test seeds were never used for selection.
 - MPPI cost weights (goal / heading / proximity / collision) and noise std (0.4 m/s, 1.0 rad/s)
   were set by hand once and not tuned, in the same spirit as default PPO hyperparameters.
+
+## Seed variance
+PPO retrained with `python train.py --seed N` for N = 0..4 and evaluated on the same 100 held-out maps:
+success 91 / 94 / 92 / 90 / 94% (mean 92.2%, range 90-94%); see results/seed_sweep.csv.
+MPPI (96%) is above all five. The committed models/best.zip (91%) was trained earlier and is not bit-reproducible
+from train.py; the retrains above are separate checkpoints and are not committed.
