@@ -36,12 +36,12 @@ python train.py                        # 500k steps (~6 min on 2 CPU cores) -> m
 python train.py --steps 1000000 --curriculum   # optional curriculum (2-3 -> 5-8 obstacles)
 tensorboard --logdir runs
 
-python evaluate.py --policy mppi --n 100
-python evaluate.py --policy ppo --model models/best.zip --n 100
-python evaluate.py --policy gotogoal --n 100   # add --no-obstacles for obstacle-free check
+python3 evaluate.py --policy mppi --n 100
+python3 evaluate.py --policy ppo --model models/best.zip --n 100
+python3 evaluate.py --policy gotogoal --n 100   # add --no-obstacles for obstacle-free check
 
-python analyze.py                      # paired analysis -> results/analysis.json
-python make_report.py                  # needs results/ppo.json and results/mppi.json
+python3 analyze.py                      # paired analysis -> results/analysis.json
+python3 make_report.py                  # needs results/ppo.json and results/mppi.json
 ```
 
 ## Results (test seeds 1000–1099, one episode each)
