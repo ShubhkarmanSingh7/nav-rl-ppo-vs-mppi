@@ -32,8 +32,8 @@ Tested on **Python 3.10.12**. From a fresh virtual environment:
 ```bash
 pip install -r requirements.txt
 
-python train.py                        # 500k steps (~6 min on 2 CPU cores) -> models/best.zip
-python train.py --steps 1000000 --curriculum   # optional curriculum (2-3 -> 5-8 obstacles)
+python3 train.py                        # 500k steps (~6 min on 2 CPU cores) -> models/best.zip
+python3 train.py --steps 1000000 --curriculum   # optional curriculum (2-3 -> 5-8 obstacles)
 tensorboard --logdir runs
 
 python3 evaluate.py --policy mppi --n 100
